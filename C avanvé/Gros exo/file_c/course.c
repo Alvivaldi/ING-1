@@ -33,6 +33,7 @@ void destroy_course(Course *course){
     free(course->name);
     course->coef=0;
     course->avg=0.0;
+    course->name = NULL;
 }
 
 

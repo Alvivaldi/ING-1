@@ -1,5 +1,6 @@
 #include <stdlib.h>
 #include "class.h"
+#include <string.h>
 
 Student **sort_promo(const Class *promo) {
     if (promo == NULL || promo->nb_students <= 0 || promo->students == NULL) {
@@ -55,9 +56,9 @@ float get_note(const char* course, Student* s){
         }
         
     }
-    else{
-            return -1.0;
-        }
+    
+    return -1.0;
+    
 }
 
 //tableau de pointeur de student

@@ -4,7 +4,7 @@
 #include "student.h"
 
 typedef struct{
-    #tableau de students
+    //tableau de students
     Student* students;
     int nb_students;
 }Class;
